@@ -2,6 +2,9 @@
 
 Safe example packages, policies and integrations. Never include real credentials.
 
+- [Copy a small community starter](community-starters/README.md): one pure Python
+  or Java tool with focused tests, or one manual text-only bot configuration.
+
 - [Govern an existing MCP server](mcp-proxy/README.md): register a scriptable MCP server, scan it
   from a Tool Host, approve two tools into a tenant package, call them, and see a change quarantined.
 - [Python Hello World](../core-mcp/hello-world-python/README.md): the same

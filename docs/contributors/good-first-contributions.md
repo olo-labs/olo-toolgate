@@ -11,5 +11,6 @@ troubleshooting instructions and focused tests are useful contributions.
 5. Open a PR explaining the resulting behavior and actual validation. Link its issue.
 
 Draft PRs are welcome for help with platform-specific checks.
+For a copyable starting point, use the [small tool and bot samples](../../examples/community-starters/README.md).
 Never attach private credentials, prompts, user files or production data.
 Read [CONTRIBUTING.md](../../CONTRIBUTING.md) for review and security requirements.
