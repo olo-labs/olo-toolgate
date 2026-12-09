@@ -47,6 +47,26 @@ toolgate validate build/toolgate/hello-0.1.0.olotool
 
 Exit codes: 0 success, 1 rejected or invalid input (or a failed build), 2 usage.
 
+To see the failure path, use a filename that does not exist in the current directory. `validate` only reads the archive. Capture the exit status immediately after the command.
+
+```sh
+toolgate validate ./missing-example.olotool
+status=$?
+if [ "$status" -ne 0 ]; then
+  printf 'Validation failed (exit %s)\n' "$status" >&2
+fi
+```
+
+```powershell
+toolgate validate ./missing-example.olotool
+$status = $LASTEXITCODE
+if ($status -ne 0) {
+    Write-Warning "Validation failed (exit $status)"
+}
+```
+
+A nonzero status means validation failed. Inspect the diagnostic before using the package. See the [development guide](../../docs/development/README.md) for the local environment setup.
+
 ## Packing
 
 The staging directory holds `toolgate-package.json` and the artifacts it lists. `pack`:
